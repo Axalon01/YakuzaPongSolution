@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.10.35027.167
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "YakuzaPong", "YakuzaPong\YakuzaPong.csproj", "{9AAF3F39-246B-4CAF-B4FF-B83DAF978C61}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{9AAF3F39-246B-4CAF-B4FF-B83DAF978C61}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9AAF3F39-246B-4CAF-B4FF-B83DAF978C61}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9AAF3F39-246B-4CAF-B4FF-B83DAF978C61}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9AAF3F39-246B-4CAF-B4FF-B83DAF978C61}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {0E1509AC-0E9E-4EB4-9370-CFB1B19AB2E9}
+	EndGlobalSection
+EndGlobal
